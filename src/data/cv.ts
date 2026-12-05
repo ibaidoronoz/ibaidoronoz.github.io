@@ -4,7 +4,7 @@
 
 import type { Lang } from '../lib/i18n';
 
-export const CV_EMAIL = 'ibaidiezoronoz93@gmail.com';
+export const CV_EMAIL = 'ibaidiezoronoz@outlook.com';
 
 export const CV_LINKS = {
   linkedin: 'https://www.linkedin.com/in/ibai-d-oronoz',
