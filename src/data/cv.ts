@@ -1,10 +1,8 @@
 // CV content, one object per language.
-// Public by design: the email is the only contact detail on the site; no phone.
+// Contact is LinkedIn and GitHub only: no email, no phone.
 // Everything else is a fact from the repositories or the LinkedIn profile.
 
 import type { Lang } from '../lib/i18n';
-
-export const CV_EMAIL = 'ibaidiezoronoz@outlook.com';
 
 export const CV_LINKS = {
   linkedin: 'https://www.linkedin.com/in/ibai-d-oronoz',

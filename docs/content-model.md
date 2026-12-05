@@ -56,7 +56,7 @@ it; a recruiter never has to.
   chains, findings or runtimes is.
 - Screenshots use fake data. See the `capture` skill.
 - Nothing about the employer beyond what `site.ts → experience` already states.
-- No email, phone or contact detail other than the LinkedIn link.
+- No email, phone or contact detail other than the LinkedIn and GitHub links.
 
 ## Case study shape
 

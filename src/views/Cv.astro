@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
-import { CV, CV_EMAIL, CV_LINKS } from '../data/cv';
+import { CV, CV_LINKS } from '../data/cv';
 import { ui } from '../data/i18n/ui';
 import { allProjects } from '../lib/projects';
 import { path, t } from '../lib/i18n';
@@ -25,7 +25,6 @@ const remaining = Math.max(0, (await allProjects(lang)).length - cv.projects.len
       <h1>{cv.name}</h1>
       <p class="cv-contact">
         <span>{cv.location}</span>
-        <a href={`mailto:${CV_EMAIL}`}><Icon name="mail" size={13} /> {CV_EMAIL}</a>
         <a href={CV_LINKS.linkedin} rel="me noopener" target="_blank"><Icon name="linkedin" size={13} /> LinkedIn</a>
         <a href={CV_LINKS.github} rel="me noopener" target="_blank"><Icon name="github" size={13} /> GitHub</a>
         <a href={CV_LINKS.site}>{CV_LINKS.site.replace('https://', '')}</a>
