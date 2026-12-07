@@ -120,3 +120,35 @@ text, more than the two stack marquee rows.
 - Total JS shipped under 10 KB, uncompressed.
 - No source maps in `dist/`.
 - Lighthouse performance ≥ 95 on a throttled mobile run before a PR to `main`.
+
+
+## Theme and design implementation
+
+- Dark is the CSS default (`:root`) and what a first visit gets; light is `[data-theme='light']`.
+  The toggle writes `data-theme` plus `data-theme-mode` and stores the choice (`auto` removes it).
+- `auto` is resolved against `prefers-color-scheme` in `Base.astro` before paint. Do not add a
+  `prefers-color-scheme` block to `global.css`: that is the drift it was removed for. No JS means
+  dark.
+- Every colour comes from a token; a hardcoded hex or `rgba()` dark value is what made light look
+  dirty (near-black step buttons, a violet fog over the hero).
+- Light builds with surfaces, not light: white cards on `--bg`, `--shadow-card` for the lift, and
+  `--glow` (100% dark, 40% light) on every coloured shadow. `--wash` (1 / 0) turns the decorative
+  accent washes off and the aurora is off in light. Keep it that way when adding a glow.
+- Inline SVGs paint with `--dg-*` tokens (`--dg-ink`, `--dg-card`, `--dg-line`, ...). Never
+  hardcode a hex in a diagram or it will disappear in one of the two themes.
+- Social cards in `og/*.png.ts` are rendered dark on purpose: an image does not follow the
+  theme of the page.
+
+- Two themes. Colour comes from `--grad` and each project's `accent` (hex in `projects.yaml`);
+  light and dark only differ in tokens, never in layout or copy.
+- Motion is pure CSS/vanilla JS. At most three signature moments on the home page; see
+  `docs/design-system.md` for the budget and the forbidden list.
+- Everything must stay disabled under `prefers-reduced-motion` and the page must work
+  without JS.
+- Visuals may illustrate ideas but never invent data (no fake metrics, logs or users).
+- `components` renders twice: the name/role strip on the featured card (`index.astro`) and
+  the cards in the hand-made diagram of that project. `includes` is bookkeeping only.
+- A case study's frontmatter `flow` is ignored when the project has a `diagram`: the diagram
+  already shows the architecture.
+- Every project has a diagram, never a screenshot: `flow`, `fork`, `layers` or `loop`, defined
+  in `projects.yaml`. The four complex ones stay hand-made in `src/components/diagrams/`.
