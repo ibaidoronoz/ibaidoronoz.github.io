@@ -69,3 +69,17 @@ a banner.
 ## Adding a project
 
 Use the `case-study` skill. Do not add a project by editing a page component.
+
+
+## Maintaining both languages
+
+- English is the default and lives at the root. Spanish lives under `/es/` (`prefixDefaultLocale:
+  false`, implemented with `src/pages/es/` wrappers over the same views).
+- Every project needs a Spanish entry in `projects.es.yaml` and a Spanish case study in
+  `src/content/case-studies/es/`. `assertCaseStudies('es')` fails the build otherwise: a
+  half-translated site never ships.
+- Chrome strings live in `src/data/i18n/ui.ts`; site prose in `src/data/site.ts`. Technical
+  names (stack items, company names) stay identical so `/work?tech=` keeps working.
+- Cross-links inside Spanish case studies point at `/es/projects/...`.
+- Use `path(lang, '/x')` and `altPath(pathname, lang)` from `src/lib/i18n.ts`. Never hardcode
+  a locale prefix.
