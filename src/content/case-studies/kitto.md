@@ -13,6 +13,9 @@ blocks:
   - label: "What it proves"
     title: "The parser is the product"
     body: "Every bank invents its own columns. Reading them without asking for a CSV template was most of the work."
+  - label: "Connected"
+    title: "Kura reads it, never writes it"
+    body: "[Kura](/projects/kura), my finance app, reads each month's split from Kitto through a versioned read-only contract."
 ---
 
 Proportional cost sharing, calculated from the real numbers.

@@ -99,3 +99,5 @@ Ese proceso encontró problemas críticos mucho antes de que llegaran a una decl
 
 En uso personal para mi propia cartera de cripto y acciones/ETF, con seis exchanges, varios
 brókers y 17 blockchains.
+
+[Kura](/es/projects/kura), mi app de finanzas, publica los movimientos del banco hacia y desde exchanges y brókers. Plutus puede compararlos con sus importaciones CSV, que siguen siendo su fuente.

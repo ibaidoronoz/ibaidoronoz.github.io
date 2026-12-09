@@ -13,6 +13,9 @@ blocks:
   - label: "Lo que demuestra"
     title: "El parser es el producto"
     body: "Cada banco se inventa sus columnas. Leerlas sin pedir una plantilla CSV fue la mayor parte del trabajo."
+  - label: "Conectado"
+    title: "Kura lo lee, nunca escribe"
+    body: "[Kura](/es/projects/kura), mi app de finanzas, lee de Kitto el reparto de cada mes con un contrato versionado de solo lectura."
 ---
 
 Reparto proporcional de costes, calculado con los números reales.

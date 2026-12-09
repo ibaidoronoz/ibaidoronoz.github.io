@@ -69,3 +69,5 @@ I set the questions and the bar of evidence; agents built the pipeline, the back
 ## Status and what's next
 
 Driving my own monthly DCA decisions. Next: completing the move to the React + FastAPI interface.
+
+The portfolio view shows the monthly savings that [Kura](/projects/kura) publishes.
