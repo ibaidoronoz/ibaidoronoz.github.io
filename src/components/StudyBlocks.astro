@@ -5,6 +5,8 @@ interface Props {
 
 const { blocks } = Astro.props;
 const pad = (n: number) => String(n).padStart(2, '0');
+// Splitting on two capture groups yields [text, label, href, text, …]. Internal links only.
+const parts = (body: string) => body.split(/\[([^\]]+)\]\((\/(?!\/)[^)]*)\)/);
 ---
 
 <div class="study-blocks">
@@ -12,7 +14,11 @@ const pad = (n: number) => String(n).padStart(2, '0');
     <article class="study-block reveal" style={`--d:${i * 0.07}s`}>
       <span class="b-label">{pad(i + 1)} — {block.label}</span>
       <h2>{block.title}</h2>
-      <p>{block.body}</p>
+      <p>
+        {parts(block.body).map((part, j, all) =>
+          j % 3 === 0 ? part : j % 3 === 1 ? <a href={all[j + 1]}>{part}</a> : null,
+        )}
+      </p>
     </article>
   ))}
 </div>

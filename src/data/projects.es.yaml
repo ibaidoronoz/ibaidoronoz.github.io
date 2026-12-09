@@ -35,6 +35,27 @@
     - "Sparklines calculadas en servidor y cacheadas, para que un post popular no machaque la API"
   fact: { label: "refresco sin clave" }
 
+- id: kura
+  diagram:
+    nodes:
+      - { title: Banco, sub: 'PSD2 · CSV' }
+      - { title: Conciliar, sub: 'sin duplicados' }
+      - { title: Clasificar, sub: 'reglas · modelo local' }
+      - { title: Ahorro, sub: 'EUR · al mes' }
+      - { title: Contratos, sub: 'solo lectura' }
+  oneLiner: "Mis cuentas bancarias, sincronizadas y clasificadas solas, para saber cada mes cuánto ingreso, gasto, invierto y ahorro."
+  highlights:
+    - "Los movimientos del banco llegan y se ordenan solos, sin apuntar nada"
+    - "Ingresos, gasto, inversión y ahorro de cada mes, en euros aunque haya varias divisas"
+    - "Avisa de cambios de precio, posibles cobros dobles y saldo corto antes de un recibo"
+    - "Lo que corriges a mano se queda corregido"
+  underTheHood:
+    - "FastAPI y SQLite en modo WAL, React en el frontend; un solo proceso, para que dos sincronizaciones no gasten el cupo del banco"
+    - "Las importaciones son idempotentes por origen y referencia del banco; el dinero se guarda en unidades menores enteras"
+    - "El modelo que aprende es estadística de comercios y palabras: explicable, en mi equipo, sin IA externa"
+    - "Cada cambio de categoría deja una fila de auditoría con el antes y el después"
+  fact: { label: "movimientos apuntados a mano" }
+
 - id: plutus
   diagram:
     nodes:

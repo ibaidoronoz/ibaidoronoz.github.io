@@ -57,12 +57,43 @@
   stack: [TypeScript, React, Vite, Express, Devvit Web, Redis, CoinGecko API]
   aiRole: { spec: Me, impl: AI agents, audit: Me }
 
+- id: kura
+  logo: /logos/kura.png
+  accent: '#10b981'
+  name: Kura
+  tier: featured
+  order: 3
+  areas: [fintech-data]
+  status: active
+  oneLiner: "My bank accounts, pulled automatically and categorised, so I know every month what I earned, spent, invested and saved."
+  fact: { value: '0', label: 'movements typed by hand' }
+  diagram:
+    kind: flow
+    highlight: 1
+    nodes:
+      - { title: Bank, sub: 'PSD2 · CSV' }
+      - { title: Reconcile, sub: 'no duplicates' }
+      - { title: Classify, sub: 'rules · local model' }
+      - { title: Savings, sub: 'EUR · monthly' }
+      - { title: Contracts, sub: 'read-only' }
+  highlights:
+    - "Bank movements arrive and sort themselves, with nothing to type"
+    - "Income, spending, investment and savings for every month, in euros across currencies"
+    - "Warns about price changes, possible double charges and a short balance before a bill"
+    - "What you correct by hand stays corrected"
+  underTheHood:
+    - "FastAPI and SQLite in WAL, React front end; a single process, so two syncs never burn the bank quota"
+    - "Imports are idempotent on source and bank reference; money is stored as integer minor units"
+    - "The learning model is payee and word statistics: explainable, on my machine, no external AI"
+    - "Every change to a category writes an audit row with before and after"
+  stack: [Python, FastAPI, SQLAlchemy, SQLite, React, TypeScript, Vite, Tailwind]
+
 - id: plutus
   logo: /logos/plutus.png
   accent: '#4f6bff'
   name: Plutus
   tier: featured
-  order: 3
+  order: 4
   areas: [fintech-data]
   status: personal-production
   oneLiner: "Six exchanges, seventeen blockchains, one correct FIFO report for Spanish tax."
@@ -91,7 +122,7 @@
   accent: '#d8590e'
   name: Engineering Platform
   tier: featured
-  order: 4
+  order: 5
   areas: [ai-agents, platform]
   status: active
   oneLiner: "Twenty repositories, one engineering standard, and the automation that keeps them honest."
@@ -117,7 +148,7 @@
   accent: '#d8bb56'
   name: Txango
   tier: featured
-  order: 5
+  order: 6
   areas: [mobile-desktop]
   status: active
   oneLiner: "Hiking navigation with the map already inside: no signal, no account, no Google services."
@@ -147,7 +178,7 @@
   accent: '#00cfee'
   name: Kairos
   tier: featured
-  order: 6
+  order: 7
   areas: [fintech-data]
   status: active
   oneLiner: "When to buy, backed by a backtest — and the discipline to delete a feature that failed it."
@@ -175,7 +206,7 @@
   accent: '#f0a53a'
   name: Nakama
   tier: featured
-  order: 7
+  order: 8
   areas: [ai-agents, mobile-desktop]
   status: personal-production
   oneLiner: "A desktop mascot that watches six of my own apps and interrupts only when it is worth it."

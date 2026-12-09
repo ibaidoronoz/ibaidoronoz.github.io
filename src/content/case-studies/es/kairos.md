@@ -83,3 +83,5 @@ cuando no lo hace, la decisión es mía.
 
 Gobierna mis propias decisiones mensuales de DCA. Siguiente: terminar el traslado a la
 interfaz React + FastAPI.
+
+La vista de cartera muestra el ahorro mensual que publica [Kura](/es/projects/kura).

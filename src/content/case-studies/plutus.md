@@ -76,3 +76,5 @@ That process caught critical issues long before they could reach a tax return:
 ## Status and what's next
 
 In personal use for my own crypto and stocks/ETFs portfolio, covering six exchanges, multiple brokers and 17 blockchains.
+
+[Kura](/projects/kura), my finance app, publishes the bank movements to and from exchanges and brokers. Plutus can compare them with its own CSV imports, which are still its source.

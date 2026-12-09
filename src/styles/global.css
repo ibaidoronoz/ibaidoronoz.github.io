@@ -2299,6 +2299,10 @@ h3 {
   gap: 1rem;
   padding-bottom: 3rem;
 }
+/* A fourth block closes the grid as one wide card, not a lonely one. */
+.study-blocks > .study-block:nth-child(4):last-child {
+  grid-column: 1 / -1;
+}
 .study-block {
   border: 1px solid var(--rule);
   border-radius: var(--radius);
@@ -2311,6 +2315,11 @@ h3 {
   text-transform: uppercase;
   color: var(--accent);
 }
+.study-block p a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .study-block h2 {
   font-size: 1.35rem;
   margin: 0.7rem 0 0.6rem;
