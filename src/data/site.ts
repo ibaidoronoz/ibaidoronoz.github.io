@@ -59,7 +59,7 @@ const en: Site = {
   role: 'Senior Software Engineer',
   focus: 'Payments & AI Engineering',
   tagline:
-    'Ten years building payment systems where errors cost money. Now I design how engineering teams ship with AI agents.',
+    'I build payment systems where errors cost money, and the AI tooling my team uses to build them.',
   location: 'Basque Country, Spain',
   pill: 'Payments × AI agents · Basque Country',
   links,
@@ -68,7 +68,7 @@ const en: Site = {
     items: group.items,
   })),
   stats: [
-    { value: '10+', label: 'years in payments' },
+    { value: '10+', label: 'years building software' },
     { value: '22', label: 'products built' },
     { value: '4', label: 'domains: payments · AI · mobile · tools' },
     { value: '164', label: 'findings in one audit' },
@@ -245,7 +245,7 @@ const es: Site = {
   role: 'Ingeniero de software senior',
   focus: 'Pagos e ingeniería de IA',
   tagline:
-    'Diez años construyendo sistemas de pago donde un error cuesta dinero. Ahora diseño cómo los equipos de ingeniería entregan con agentes de IA.',
+    'Construyo sistemas de pago donde un error cuesta dinero, y las herramientas de IA con las que mi equipo los construye.',
   location: 'País Vasco, España',
   pill: 'Pagos × agentes de IA · País Vasco',
   links,
@@ -254,7 +254,7 @@ const es: Site = {
     items: group.items,
   })),
   stats: [
-    { value: '10+', label: 'años en pagos' },
+    { value: '10+', label: 'años creando software' },
     { value: '22', label: 'productos propios' },
     { value: '4', label: 'dominios: pagos · IA · móvil · herramientas' },
     { value: '164', label: 'hallazgos en una auditoría' },
