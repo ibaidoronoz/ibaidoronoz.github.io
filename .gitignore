@@ -6,3 +6,5 @@ dist/
 *.map
 .openchamber/
 desktop.ini
+.claude/settings.local.json
+.opencode/

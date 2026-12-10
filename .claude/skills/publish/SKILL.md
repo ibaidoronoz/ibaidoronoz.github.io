@@ -24,7 +24,7 @@ description: "Ship a change to the live portfolio: verify, branch, PR from devel
    npm run verify
    ```
 
-   `astro check` must report zero errors and the build must produce `dist/`. A Zod error in
+   `astro check` must report zero errors, the tests must pass and the build must produce `dist/`. A Zod error in
    `projects.yaml` fails here, which is the point.
 
 2. **Check what changed**:
@@ -46,6 +46,11 @@ description: "Ship a change to the live portfolio: verify, branch, PR from devel
 
 5. **Merge, then confirm the deploy** in the Actions tab. If the deploy fails, the previous
    site stays live; fix forward on `development` and open a new PR instead of force-pushing.
+
+6. **Refresh the GitHub profile if the featured set changed.** Copy
+   https://ibaidoronoz.github.io/profile/README.md over `README.md` in
+   `ibaidoronoz/ibaidoronoz`. That is a public push: ask first. Other changes reach the
+   profile through the images and need nothing.
 
 ## Traps
 
