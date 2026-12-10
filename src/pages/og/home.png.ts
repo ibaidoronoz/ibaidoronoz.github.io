@@ -11,8 +11,8 @@ export const GET: APIRoute = async () => {
       role: site.role,
       focus: site.focus,
       lines: [
-        'Ten years building payment systems where errors cost money.',
-        'Now I design how engineering teams ship with AI agents.',
+        'I build payment systems where errors cost money,',
+        'and the AI tooling my team uses to build them.',
       ],
       location: site.location,
     }),

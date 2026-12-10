@@ -63,11 +63,11 @@ const en: Cv = {
   role: 'Senior Software Engineer — Payments Infrastructure & AI Engineering',
   location: 'Basque Country, Spain',
   profile: [
-    'Ten years building backend systems where errors cost money: payment orchestration, smart routing, SWIFT and FIX integrations, and distributed architectures that have to reconcile before they can move on.',
+    'Backend systems where errors cost money: payment orchestration, smart routing, SWIFT and FIX integrations, and distributed architectures that have to reconcile before they can move on.',
     'In parallel I lead AI enablement for engineering teams: governed agent workflows, versioned playbooks and human gates where being wrong is expensive.',
   ],
   highlights: [
-    { value: '10+', label: 'years in payments' },
+    { value: '10+', label: 'years building software' },
     { value: '20', label: 'repositories, one contract' },
     { value: '164', label: 'audit findings, prioritised' },
     { value: '22', label: 'products of my own' },
@@ -189,11 +189,11 @@ const es: Cv = {
   role: 'Ingeniero de software senior — Infraestructura de pagos e ingeniería de IA',
   location: 'País Vasco, España',
   profile: [
-    'Diez años construyendo sistemas backend donde un error cuesta dinero: orquestación de pagos, enrutamiento inteligente, integraciones SWIFT y FIX, y arquitecturas distribuidas que tienen que conciliar antes de seguir.',
+    'Sistemas backend donde un error cuesta dinero: orquestación de pagos, enrutamiento inteligente, integraciones SWIFT y FIX, y arquitecturas distribuidas que tienen que conciliar antes de seguir.',
     'En paralelo lidero la adopción de IA en equipos de ingeniería: flujos de agentes gobernados, playbooks versionados y puertas humanas donde equivocarse es caro.',
   ],
   highlights: [
-    { value: '10+', label: 'años en pagos' },
+    { value: '10+', label: 'años creando software' },
     { value: '20', label: 'repositorios, un contrato' },
     { value: '164', label: 'hallazgos priorizados' },
     { value: '22', label: 'productos propios' },
