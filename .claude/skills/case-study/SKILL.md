@@ -93,6 +93,8 @@ fix the data.
 4. Point the logo at an existing file, or drop the `logo` field. Never reference a path
    that does not exist.
 5. Run `npm run verify`.
+6. If a project became or stopped being `featured`, or the featured order changed, the
+   GitHub profile README needs copying again after the deploy (see the `publish` skill).
 
 ## Traps
 

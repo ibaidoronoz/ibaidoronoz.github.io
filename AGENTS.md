@@ -11,7 +11,8 @@ npm run dev       # http://localhost:4321
 npm run build     # static output in dist/
 npm run preview   # serve dist/ locally
 npm run check     # astro check (types + content schema)
-npm run verify    # check + build: the gate before any commit
+npm test          # node:test for the GitHub profile builders
+npm run verify    # check + test + build: the gate before any commit
 ```
 
 ## Branches and deploys
@@ -19,6 +20,7 @@ npm run verify    # check + build: the gate before any commit
 - `development` is where work lands. `main` is production: a push to it deploys to Pages.
 - Never push to `main` directly. Open a pull request from `development` into `main`.
 - Commit only when the user asks. One logical change per commit, conventional style, English.
+- Work may land directly on `development`; a release is the pull request from `development` into `main`.
 - The deploy workflow runs only on `main`. A green PR does not prove a green deploy.
 
 ## Hard constraints
@@ -52,13 +54,17 @@ src/pages/projects/[id].astro    case-study pages
 src/pages/cv.astro               CV page with print styles
 src/pages/og/[id].png.ts         social image per project, generated at build with sharp
 src/pages/sitemap.xml.ts         sitemap endpoint, with hreflang alternates
+src/lib/profile.ts               SVG and README builders for the GitHub profile cover
+src/lib/profile-data.ts          their content, from the collections and site.ts
+src/pages/profile/               banner, cards, stack strip and README served under /profile/
+tests/                           node:test suite for the profile builders
 src/components/FlowDiagram.astro generated diagram: flow, fork, layers, loop
 src/components/diagrams/*        the three hand-made diagrams
 src/styles/global.css            the whole design system (system fonts, light + dark)
 docs/content-model.md            where every text lives and its limits
 docs/design-system.md            tokens, motion budget, accessibility and perf floors
 .claude/skills/*                 case-study, copy, publish
-.github/workflows/ci.yml         check + build + asset guards on every PR
+.github/workflows/ci.yml         check + test + build + asset guards on every PR
 .github/workflows/deploy.yml     build + deploy to Pages on push to main
 ```
 
@@ -75,9 +81,26 @@ docs/design-system.md            tokens, motion budget, accessibility and perf f
 - The only contact details are LinkedIn, GitHub and the site URL. No email, no phone.
 - Regenerate both PDFs after touching `cv.ts`; they cannot be verified by the build.
 
+## GitHub profile cover
+
+`github.com/ibaidoronoz` shows the `README.md` of the public repo `ibaidoronoz/ibaidoronoz`.
+It only links images served from `/profile/`, so text, logo and stack changes reach the
+profile on the next deploy.
+
+- Never hand-edit that README. Copy it again from `/profile/README.md` only when the set or
+  order of featured projects changes, or its alt texts or links do.
+- `src/lib/profile.ts` has no imports so `node --test` runs it as is. Keep it that way.
+- An SVG image cannot load anything: logos are data URIs, fonts are system stacks, and text
+  is cut by character count.
+- The typing animation uses fill mode `backwards`. With `both` the clip stayed on and cut
+  the longest line.
+
 ## Verifying
 
-- `npm run verify` before any commit: `astro check` clean and `dist/` produced.
+- `npm run verify` before any commit: `astro check` clean, tests green and `dist/` produced.
 - A Zod error in `projects.yaml` fails the build. Fix the data, never the schema.
 - `dist/` is public: no source maps, no secrets, no real data, no heavy assets.
 
+## Git workflow
+
+- PR base: `development`. Follow the shared `git-workflow` skill in Prometheus before branching, committing, or merging.

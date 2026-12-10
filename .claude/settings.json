@@ -1,0 +1,20 @@
+{
+  "extraKnownMarketplaces": {
+    "prometheus": {
+      "source": {
+        "source": "github",
+        "repo": "ibaidoronoz/Prometheus"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "core@prometheus": true,
+    "authoring@prometheus": true
+  },
+  "permissions": {
+    "deny": [
+      "Read(**/.env)",
+      "Read(**/.env.local)"
+    ]
+  }
+}
