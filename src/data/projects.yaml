@@ -132,15 +132,17 @@
     - "One home per skill: a duplicate slug fails the fleet validator"
     - "Every repository starts from the same, tested context"
     - "The gateway and the ops panel share one service catalogue"
+    - "Native Compose apps follow the same Android pattern: QR pairing, Keystore token, pinned CA, encrypted cache and an offline outbox"
   underTheHood:
     - "check.py --fleet validates agent entry points, git workflow and secret rules in every sibling repo"
     - "Only a skill's short description loads by default; the body loads on demand"
+    - "Nine Android skills in Prometheus cover pairing, offline sync, app lock, Room migrations, Compose UI, builds, releases and emulator tests"
   components:
     - { name: Prometheus, role: shared AI context, logo: /logos/prometheus.png, accent: '#8b5cf6' }
     - { name: Torii, role: one gateway, logo: /logos/torii.png, accent: '#22d3ee' }
     - { name: Kagi, role: single sign-on, logo: /logos/kagi.png, accent: '#ff8a00' }
     - { name: Festive, role: shared UI engine, logo: /logos/festive.png, accent: '#e04fb8' }
-  stack: [Markdown, JSON manifests, Python, FastAPI, Caddy, React, TypeScript]
+  stack: [Markdown, JSON manifests, Python, FastAPI, Caddy, React, TypeScript, Kotlin, Android, Jetpack Compose, Room]
   includes: [Prometheus, Torii, Kagi, Festive]
 
 - id: txango

@@ -81,9 +81,11 @@
     - "Un solo hogar por skill: un slug duplicado rompe el validador de la flota"
     - "Cada repositorio arranca del mismo contexto, probado"
     - "La puerta de entrada y el panel de operaciones comparten un catálogo de servicios"
+    - "Las apps nativas en Compose siguen el mismo patrón Android: emparejamiento por QR, token en Keystore, CA pineada, caché cifrada y outbox sin conexión"
   underTheHood:
     - "check.py --fleet valida puntos de entrada de agentes, flujo de git y reglas de secretos en cada repositorio hermano"
     - "Por defecto solo carga la descripción corta de cada skill; el cuerpo se carga cuando hace falta"
+    - "Nueve skills Android en Prometheus cubren emparejamiento, sincronización offline, bloqueo de app, migraciones Room, UI Compose, builds, releases y tests en emulador"
   fact: { label: "repositorios, un contrato" }
   components:
     - { name: Prometheus, role: contexto de IA compartido }
