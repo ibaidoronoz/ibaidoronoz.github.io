@@ -64,7 +64,7 @@ const en: Cv = {
   location: 'Basque Country, Spain',
   profile: [
     'Backend systems where errors cost money: payment orchestration, smart routing, SWIFT and FIX integrations, and distributed architectures that have to reconcile before they can move on.',
-    'In parallel I lead AI enablement for engineering teams: governed agent workflows, versioned playbooks and human gates where being wrong is expensive.',
+    'In parallel I lead AI enablement for engineering teams: governed agent workflows, versioned playbooks and human gates where being wrong is expensive. I also build native Android apps in Kotlin and Compose under a shared offline-first pattern.',
   ],
   highlights: [
     { value: '10+', label: 'years building software' },
@@ -179,7 +179,7 @@ const en: Cv = {
     { label: 'Payments', items: ['SWIFT', 'FIX', 'Smart routing', 'Orchestration'] },
     { label: 'Backend', items: ['TypeScript', 'Node.js', 'Java', 'Spring Boot', 'NestJS', 'Python', 'FastAPI', 'C#', 'PostgreSQL', 'MongoDB', 'Redis', 'Microservices'] },
     { label: 'AI & agents', items: ['Claude Code', 'Devin', 'Windsurf', 'MCP', 'Local models'] },
-    { label: 'Web & mobile', items: ['React', 'Next.js', 'Angular', 'Ionic', 'Kotlin', 'Compose', 'Tauri'] },
+    { label: 'Web & mobile', items: ['React', 'Next.js', 'Angular', 'Ionic', 'Kotlin', 'Compose', 'Android', 'Room', 'Tauri'] },
     { label: 'Platform', items: ['Docker', 'Kubernetes', 'Caddy', 'Playwright', 'Vitest'] },
   ],
 };
@@ -190,7 +190,7 @@ const es: Cv = {
   location: 'País Vasco, España',
   profile: [
     'Sistemas backend donde un error cuesta dinero: orquestación de pagos, enrutamiento inteligente, integraciones SWIFT y FIX, y arquitecturas distribuidas que tienen que conciliar antes de seguir.',
-    'En paralelo lidero la adopción de IA en equipos de ingeniería: flujos de agentes gobernados, playbooks versionados y puertas humanas donde equivocarse es caro.',
+    'En paralelo lidero la adopción de IA en equipos de ingeniería: flujos de agentes gobernados, playbooks versionados y puertas humanas donde equivocarse es caro. También construyo apps Android nativas en Kotlin y Compose bajo un patrón offline-first común.',
   ],
   highlights: [
     { value: '10+', label: 'años creando software' },
@@ -305,7 +305,7 @@ const es: Cv = {
     { label: 'Pagos', items: ['SWIFT', 'FIX', 'Enrutamiento', 'Orquestación'] },
     { label: 'Backend', items: ['TypeScript', 'Node.js', 'Java', 'Spring Boot', 'NestJS', 'Python', 'FastAPI', 'C#', 'PostgreSQL', 'MongoDB', 'Redis', 'Microservicios'] },
     { label: 'IA y agentes', items: ['Claude Code', 'Devin', 'Windsurf', 'MCP', 'Modelos locales'] },
-    { label: 'Web y móvil', items: ['React', 'Next.js', 'Angular', 'Ionic', 'Kotlin', 'Compose', 'Tauri'] },
+    { label: 'Web y móvil', items: ['React', 'Next.js', 'Angular', 'Ionic', 'Kotlin', 'Compose', 'Android', 'Room', 'Tauri'] },
     { label: 'Plataforma', items: ['Docker', 'Kubernetes', 'Caddy', 'Playwright', 'Vitest'] },
   ],
 };
