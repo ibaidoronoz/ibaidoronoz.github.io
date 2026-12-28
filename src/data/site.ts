@@ -69,7 +69,7 @@ const en: Site = {
   })),
   stats: [
     { value: '10+', label: 'years building software' },
-    { value: '22', label: 'products built' },
+    { value: '24', label: 'products built' },
     { value: '4', label: 'domains: payments · AI · mobile · tools' },
     { value: '164', label: 'findings in one audit' },
   ],
@@ -85,7 +85,7 @@ const en: Site = {
       { label: 'AI agents', sub: 'Governed workflows', stack: ['TypeScript', 'Claude Code'] },
     ],
   },
-  ownProducts: '22 products of my own, built alongside the job',
+  ownProducts: '24 products of my own, built alongside the job',
   models: [
     {
       title: 'Context is the product',
@@ -255,7 +255,7 @@ const es: Site = {
   })),
   stats: [
     { value: '10+', label: 'años creando software' },
-    { value: '22', label: 'productos propios' },
+    { value: '24', label: 'productos propios' },
     { value: '4', label: 'dominios: pagos · IA · móvil · herramientas' },
     { value: '164', label: 'hallazgos en una auditoría' },
   ],
@@ -271,7 +271,7 @@ const es: Site = {
       { label: 'Agentes de IA', sub: 'Flujos gobernados', stack: ['TypeScript', 'Claude Code'] },
     ],
   },
-  ownProducts: '22 productos propios, construidos en paralelo al trabajo',
+  ownProducts: '24 productos propios, construidos en paralelo al trabajo',
   models: [
     {
       title: 'El contexto es el producto',

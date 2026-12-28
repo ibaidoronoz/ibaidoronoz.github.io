@@ -145,6 +145,28 @@
     - "Panel sin build: HTML, CSS y módulos ES sobre SSE, servidos por el mismo proceso"
   fact: { label: "interrupciones como máximo" }
 
+- id: haven
+  diagram:
+    nodes:
+      - { title: Mapas, sub: 'vector · sombreado · FTS4' }
+      - { title: Rutas, sub: 'a pie · bici · coche' }
+      - { title: Biblioteca, sub: 'ZIM · Wikipedia · libros' }
+      - { title: Guías, sub: '30 guías · primeros auxilios' }
+      - { title: IA local, sub: 'llama.cpp · citas [n]' }
+      - { title: Inventario, sub: 'agua · comida · días' }
+  oneLiner: "Días sin red, resueltos: mapas sin conexión, rutas, biblioteca ZIM, 30 guías e IA local en un solo móvil."
+  highlights:
+    - "Mapas Mapsforge sin conexión con sombreado, búsqueda FTS4 de lugares y calles, POIs y sin Play Services"
+    - "Enrutado BRouter embebido a pie, en bici y en coche, con pasos, desnivel y rutas transfronterizas"
+    - "Biblioteca Kiwix en ZIM, 30 guías en 10 categorías, 11 categorías de inventario y autonomía de agua y comida en días"
+    - "IA local opcional con citas [n]; 272 tests JVM y sin cuentas, backend, anuncios ni telemetría"
+  underTheHood:
+    - "Kotlin y Compose Material 3 con Room v4 y migraciones explícitas; las integraciones nativas van tras interfaces de dominio"
+    - "Mapas Mapsforge, sombreado DEM y paquetes aéreos PNOA; FTS4 porque el SQLite de Android no trae FTS5"
+    - "BRouter embebido para andar, bici y coche con peticiones serializadas; libkiwix 2.7 para la estantería y el lector ZIM"
+    - "llama.cpp JNI con RAG FTS4 sobre las guías y citas [n] forzadas; paquetes instalados de forma atómica con SHA-256"
+  fact: { label: "guías sin conexión" }
+
 - id: oracle
   oneLiner: "Todos los servicios en una pantalla: estado, logs, métricas y un reinicio que sabe parar."
   highlights:
@@ -283,6 +305,27 @@
     - "Prueba de humo diaria, evals por alias antes de cambiar un modelo y un aviso semanal cuando sale una versión nueva"
     - "Respaldo de local a nube solo para las claves que pueden usarla; el bloqueo también vale para el respaldo"
   fact: { label: "apps tras una pasarela" }
+
+- id: apto
+  diagram:
+    nodes:
+      - { title: Contenido, sub: '2.999 preguntas · 470 reglas' }
+      - { title: Práctica, sub: 'objetivo diario · racha' }
+      - { title: Simulacro, sub: '30 preguntas · 30 min' }
+      - { title: Tutor, sub: 'modelo local · citas' }
+      - { title: Preparación, sub: 'reglas deterministas' }
+  oneLiner: "Prepara el teórico del permiso B sin conexión: 2.999 preguntas, rachas diarias y un tutor local que cita las normas."
+  highlights:
+    - "2.999 preguntas y 470 fichas de regla en los 17 temas, cada pregunta propia ligada a una norma del BOE"
+    - "Simulacros de 30 preguntas y 30 minutos con 3 fallos como máximo, más los 54 tests de la revista DGT"
+    - "Objetivo diario, racha y recordatorios: un bucle tipo Duolingo con cuenta atrás para el examen"
+    - "Tutor local opcional con respuestas citadas; la app no tiene permiso de INTERNET y la IA nunca corrige"
+  underTheHood:
+    - "Pipeline de contenido en YAML: validador y exportador generan un JSON con hash; Room v3 guarda el progreso tras ProgressRepository"
+    - "Kotlin y Compose Material 3; reglas de dominio en Kotlin puro para test, examen, preparación y selector, con tests JVM"
+    - "Motor llama.cpp JNI sobre un GGUF importado; recuperación BM25 sobre fichas de regla con citas [1] forzadas"
+    - "PIN con bloqueo progresivo, huella vía AndroidKeyStore, FLAG_SECURE y copias JSON versionadas por SAF"
+  fact: { label: "preguntas sin conexión" }
 
 - id: kitto
   diagram:
