@@ -227,6 +227,38 @@
     - "Panel without a build: HTML, CSS and ES modules over SSE, served by the same process"
   stack: [Python, FastAPI, SQLite, C#, .NET, WinForms, WebView2, JavaScript]
 
+- id: haven
+  logo: /logos/haven.png
+  accent: '#e8c27c'
+  name: Haven
+  tier: featured
+  order: 9
+  areas: [mobile-desktop]
+  status: active
+  oneLiner: "Days without network, covered: offline maps, routing, a ZIM library, 30 guides and local AI on one phone."
+  fact: { value: '30', label: 'guides offline' }
+  diagram:
+    kind: flow
+    highlight: 4
+    nodes:
+      - { title: Maps, sub: 'vector · hillshade · FTS4' }
+      - { title: Route, sub: 'walk · bike · drive' }
+      - { title: Library, sub: 'ZIM · Wikipedia · books' }
+      - { title: Guides, sub: '30 guides · first aid' }
+      - { title: Local AI, sub: 'llama.cpp · [n] cites' }
+      - { title: Inventory, sub: 'water · food · days' }
+  highlights:
+    - "Offline Mapsforge maps with hill shading, FTS4 search over places and streets, POIs and no Play Services"
+    - "Embedded BRouter routing for walking, cycling and driving, with steps, elevation and cross-border routes"
+    - "Kiwix ZIM library, 30 guides in 10 categories, 11 inventory categories and water and food autonomy in days"
+    - "Optional local AI with [n] citations; 272 JVM tests and no accounts, backend, ads or telemetry"
+  underTheHood:
+    - "Kotlin and Compose Material 3 with Room v4 and explicit migrations; native integrations sit behind domain interfaces"
+    - "Mapsforge maps, DEM hill shading and PNOA aerial packs; FTS4 because Android SQLite has no FTS5"
+    - "BRouter embedded for walking, cycling and driving with serialized requests; libkiwix 2.7 for the ZIM shelf and reader"
+    - "llama.cpp JNI with FTS4 RAG over guides and forced [n] citations; packs installed atomically with SHA-256"
+  stack: [Kotlin, Jetpack Compose, Room, Mapsforge, BRouter, libkiwix, llama.cpp, Python]
+
 # ───────────── Selected ─────────────
 - id: oracle
   logo: /logos/oracle.png
@@ -455,6 +487,37 @@
     - "Daily smoke test, per-alias evals before changing a model, and a weekly notice when a new release appears"
     - "Fallback from local to cloud only for keys allowed to use it; the block applies to the fallback too"
   stack: [Bifrost, Python, PowerShell, Ollama, Groq, pytest]
+
+- id: apto
+  logo: /logos/apto.png
+  accent: '#f7b221'
+  name: Apto
+  tier: selected
+  order: 19
+  areas: [mobile-desktop]
+  status: active
+  oneLiner: "Study for the Spanish B driving-theory exam offline: 2,999 questions, daily streaks and a local tutor that cites the rules."
+  fact: { value: '2,999', label: 'questions offline' }
+  diagram:
+    kind: flow
+    highlight: 3
+    nodes:
+      - { title: Content, sub: '2,999 questions · 470 rules' }
+      - { title: Practice, sub: 'daily goal · streak' }
+      - { title: Mock, sub: '30 questions · 30 min' }
+      - { title: Tutor, sub: 'local model · cited' }
+      - { title: Readiness, sub: 'deterministic rules' }
+  highlights:
+    - "2,999 questions and 470 rule cards across the 17 topics, every own question tied to a BOE-referenced rule"
+    - "30-question, 30-minute mock exams with at most 3 errors, plus all 54 DGT magazine tests"
+    - "Daily goal, streak and reminders: a Duolingo-style loop with an exam countdown"
+    - "Optional local tutor with cited answers; the app has no INTERNET permission and AI never grades"
+  underTheHood:
+    - "YAML content pipeline: validator and exporter write a hashed JSON asset; Room v3 keeps progress behind ProgressRepository"
+    - "Kotlin and Compose Material 3; pure-Kotlin domain rules for quiz, exam, readiness and selector, tested on the JVM"
+    - "llama.cpp JNI engine over an imported GGUF model; BM25 retrieval over rule cards with forced [1] citations"
+    - "PIN with progressive lockout, fingerprint via AndroidKeyStore, FLAG_SECURE and versioned JSON backups via SAF"
+  stack: [Kotlin, Jetpack Compose, Room, DataStore, WorkManager, llama.cpp, Python]
 
 # ───────────── Archive ─────────────
 - id: kitto

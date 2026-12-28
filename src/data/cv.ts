@@ -70,7 +70,7 @@ const en: Cv = {
     { value: '10+', label: 'years building software' },
     { value: '20', label: 'repositories, one contract' },
     { value: '164', label: 'audit findings, prioritised' },
-    { value: '22', label: 'products of my own' },
+    { value: '24', label: 'products of my own' },
   ],
   roles: [
     {
@@ -196,7 +196,7 @@ const es: Cv = {
     { value: '10+', label: 'años creando software' },
     { value: '20', label: 'repositorios, un contrato' },
     { value: '164', label: 'hallazgos priorizados' },
-    { value: '22', label: 'productos propios' },
+    { value: '24', label: 'productos propios' },
   ],
   roles: [
     {
